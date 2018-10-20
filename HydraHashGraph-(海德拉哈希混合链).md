@@ -1,3 +1,9 @@
+[[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
+
+KDH 快速入门指南
+
+
+
 KDH 自主研发一个前所未有的新创‘混合型’的区块链, 称之
 为: Hydrahashgraph, 中文名称: 海德拉哈希混合链, 综合了 
 顶尖的区块链底层技术; 以太坊, EOS, 量子链, 及哈希图共识
@@ -10,10 +16,6 @@ Hydrahashgraph 是以基于DAG 网来搭建的一种数据结构和共
 识算法, 结合了Gossip 协议的虚拟投票的共识机制算法达成分
 布式一致性, 是底交易费, 去中心化, 无需挖矿的互联网底层信
 任网络。
-
-
-[[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
-
 
 
 Hydrahashgraph 是足以处理规模巨大的金融机构的商业事务,
