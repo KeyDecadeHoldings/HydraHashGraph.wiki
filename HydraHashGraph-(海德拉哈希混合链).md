@@ -1,6 +1,6 @@
 [[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
 
-KDH 快速入门指南
+# KDH 快速入门指南
 
 
 
