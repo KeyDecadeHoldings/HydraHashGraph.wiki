@@ -53,8 +53,8 @@ Hydrahashgraph 是足以处理规模巨大的金融机构的商业事务,
 快速的处理速度，使得分布式记账技术 <br>
 广泛应用在商业层面出现了一道曙光，<br>
 但是哈希图在公链应用与共识演算仍有一些局限。<br>
- 
-如今，Key Decade Holdings控股集团（简称KDH）<br>
+
+ 如今，Key Decade Holdings控股集团（简称KDH）<br>
 开发出世界首个“混合型”的区块链，<br>
 名称叫做“海德拉哈希混合链” (Hydra Hashgraph)。<br>
  
