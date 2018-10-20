@@ -1,12 +1,12 @@
 [[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
 
-# KDH 快速入门指南
+# 海德拉哈希混合链 快速入门指南
 
 * <a href="#1"> KDH 介绍</a>
 * <a href="#2"> 目前区块链交易传输量到底有多慢呢？</a>
 * <a href="#3"> 哈希图的交易传输量到底有多快呢？</a>
 
-## <a id="1"> KDH 介绍
+## <a id="1"> 海德拉哈希混合链 介绍
 
 KDH 自主研发一个前所未有的新创‘混合型’的区块链, 称之
 为: Hydrahashgraph, 中文名称: 海德拉哈希混合链, 综合了 
