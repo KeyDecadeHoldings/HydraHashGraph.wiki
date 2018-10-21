@@ -16,7 +16,7 @@
 
 ## <a id="1"> KDH 简介
 
-Key Decade Holdings, 称为 KDH控股集  （简称 KDH）<br>
+Key Decade Holdings, 称为 KDH控股集        （简称 KDH）<br>
 
 创始于2017年，是一家位于在英属维尔京群岛 (BVI) 的 Fintech公司。<br>
 
