@@ -1,6 +1,6 @@
 # DGF官方文档
 
-![DGF](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Image/DGF.jpg)
+
 
 欢迎访问DGF项目的中文百科，如果您有任何建议、勘误，请与我们联系。
 
