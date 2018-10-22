@@ -212,7 +212,7 @@ KDH币持有者 — 7%<br>
 1. 每当玩家投入的金额超过0.1 ETH， <br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;空投的整体机率会上升0.1%，<br> 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;直到有玩家赢得空投，<br> 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;此时赢取机率会重新由5%开始起算。<br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;此时赢取机率会重新由5%开始起算。<br> <br>
  
 2. 玩家赢得空投, 空投池奖金比例视其所投入的资金来计算：<br> 
 
