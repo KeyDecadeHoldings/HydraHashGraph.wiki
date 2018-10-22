@@ -268,3 +268,19 @@ KDH持有者 — 7%<br>
 社区维护 — 3%<br>
 进下一轮DGF奖池 — 10%<br>
 
+## <a id="13"> 常遇到的问题:
+
+下一个的百万千万也就是您了!!!
+
+## <a id="14"> 更多详情
+
+KDH官方网址 
+http://www.kdhgroup.com/
+
+海德拉哈希混合链白皮书 
+http://www.kdhgroup.com/海德拉哈希混合链白皮书
+
+海德拉哈希混合链游览器 
+（区块链交易数据库)
+http://www.hydrahashgraph.com
+
