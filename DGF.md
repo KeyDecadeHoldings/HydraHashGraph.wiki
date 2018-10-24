@@ -310,7 +310,6 @@ KDH持有者 — 7%<br>
 ## <a id="16"> **KDH**团队介绍
 
 ![KDH](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/KDH%20logo%20-%20white%20s.jpg)
-
 **KDH**团队历史与背景 <br>
 
 · **Key Decade Holdings**, 称为 **KDH**控股集团 <br>
@@ -329,7 +328,6 @@ KDH持有者 — 7%<br>
 ## <a id="17"> 海德拉哈希混合链介绍
 
 [[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
-
 世界首个“混合型”的超级区块链 <br>
 
 **KDH**背后的“大牛技术” <br>
