@@ -329,13 +329,22 @@ KDH持有者 — 7%<br>
 ## <a id="17"> 海德拉哈希混合链介绍
 
 [[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
-海德拉哈希混合链（**Hydrahashgraph**），是以基于 **DAG** 网来搭建的一种数据结构和共 识算法，结合了 **Gossip** 协议的虚拟投票的共识机制算法达成分布式一致性，是底交易费，去中心化，无需挖矿的互联网底层信任网络。<br>
 
-海德拉哈希混合链白皮书 
-**http://www.kdhgroup.com/**海德拉哈希混合链白皮书
+世界首个“混合型”的超级区块链 <br>
 
-海德拉哈希混合链
-**http://www.hydrahashgraph.com**
+**KDH**背后的“大牛技术” <br>
+海德拉哈希混合链“**Hydrahashgraph**” <br>
+超音速、安全、稳定、<br>
+区块链世界的杀手级应用技术 <br>
+
+·兼容哈希图与以太坊、EOS、量子链等区块链技术。<br>
+·具备全球拨尖性的百万 TPS 超级区链。<br>
+
+海德拉哈希混合链白皮书 <br>
+**http://www.kdhgroup.com/**海德拉哈希混合链白皮书 <br>
+
+海德拉哈希混合链 <br>
+**http://www.hydrahashgraph.com** <br>
 
 ## <a id="18"> 更多详情
 
