@@ -287,6 +287,7 @@ KDH持有者 — 7%<br>
 
 ## <a id="16"> **KDH**团队介绍
 
+![KDH](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/KDH%20logo%20-%20white%20s.jpg)
 **KDH**团队历史与背景 <br>
 
 · **Key Decade Holdings**, 称为 **KDH**控股集团 <br>
@@ -311,4 +312,6 @@ KDH持有者 — 7%<br>
 
 海德拉哈希混合链
 **http://www.hydrahashgraph.com**
+
+## <a id="18"> 更多详情
 
