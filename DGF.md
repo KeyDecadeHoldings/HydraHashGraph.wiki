@@ -313,7 +313,7 @@ KDH持有者 — 7%<br>
 **KDH**团队历史与背景 <br>
 
 · **Key Decade Holdings**, 称为 **KDH**控股集团 <br>
-（简称** KDH**）<br>
+（简称 KDH）<br>
 
 · 创始于2017年，是一家位于在英属维尔京群岛 (**BVI**) 的**Fintech**公司。<br>
 
