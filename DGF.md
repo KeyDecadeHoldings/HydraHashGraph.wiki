@@ -344,6 +344,11 @@ KDH持有者 — 7%<br>
 KDH官方网址 
 http://www.kdhgroup.com/
 
+[[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
+海德拉哈希混合链， 
+是以基于DAG 网来搭建的一种数据结构和共 识算法, 结合了Gossip 协议的虚拟投票的共识机制算法达成分布式一致性, 
+是底交易费, 去中心化, 无需挖矿的互联网底层信 任网络。 
+
 海德拉哈希混合链白皮书 
 http://www.kdhgroup.com/海德拉哈希混合链白皮书
 
