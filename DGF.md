@@ -2,13 +2,13 @@
 
 ![DGF](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Image/DGF.jpg)
 
-欢迎访问DGF项目的中文百科，如果您有任何建议、勘误，请与我们联系。
+欢迎访问**DGF**项目的中文百科，如果您有任何建议、勘误，请与我们联系。
 
-KDH官方网址
-http://www.kdhgroup.com
+**KDH**官方网址
+**http://www.kdhgroup.com**
 
 
-# DGF 快速入门指南
+# **DGF**快速入门指南
 
 * <a href="#1"> DGF项目简介
 * <a href="#2"> HYDRA智能合约
@@ -36,7 +36,7 @@ DGF，中文名称 “分布式增长基金” <br>
 从接受交易到结算所需的时间， <br>
 及所花费的资源（如CPU或内存）等。 <br>
 
-***TPS**又称系统的吞吐量（每秒能够处理的交易数量） <br>
+**TPS**又称系统的吞吐量（每秒能够处理的交易数量） <br>
 
 ## <a id="2"> HYDRA智能合约
 
@@ -44,7 +44,7 @@ DGF，中文名称 “分布式增长基金” <br>
 是以基于DAG网来搭建的一种数据结构和共识算法，<br>
 利用了HYDRA智能合约编写完成的分布式应用程序。 <br>
 
-• DGF游戏规则与玩法、奖金分配及拨比是写死在HYDRA智能合约的代码中， <br>
+•DGF游戏规则与玩法、奖金分配及拨比是写死在HYDRA智能合约的代码中， <br>
 完全公开透明与公正，无法修改及变更。 <br>
 
 没有任何人包括发行者有权利， <br>
