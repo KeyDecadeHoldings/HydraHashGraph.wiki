@@ -93,7 +93,7 @@ https://www.jianshu.com/p/2d23c58624d4?from=groupmessage <br>
 · 最后一个买入令牌的人将可获得奖池里的巨额奖金。<br>
 
 
-## <a id="5"> **DGF****游戏概述**
+## <a id="5"> **DGF游戏概述**
 
 当游戏正式启动: <br>
 
@@ -118,7 +118,7 @@ https://www.jianshu.com/p/2d23c58624d4?from=groupmessage <br>
 10. **KDH**币持有者会则依持有**KDH**币的数量在游戏中分配到 **ETH** <br>
 
 
-## <a id="6"> **KDH****Token简介**
+## <a id="6"> **KDH Token**
 
 全球首个“资产化”代币 <br>
 
