@@ -1,6 +1,6 @@
 ![KDH](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/KDH%20logo%20-%20white%20s.jpg)
 
-**KDH 背后的“大牛技术” <br>**
+**KDH背后的“大牛技术” <br>**
 **海德拉哈希混合链（Hydra Hashgraph）， <br>**
 **超音速、安全、稳定、 <br>**
 **区块链世界的杀手级应用技术 <br>**
@@ -9,19 +9,22 @@
 
 * <a href="#1"> KDH 简介
 * <a href="#2"> 区块链（Blockchain）
-* <a href="#3"> 当今区块链的交易速度 (TPS)
+* <a href="#3"> 当今区块链的交易速度（TPS）
 * <a href="#4"> 哈希图“hashgraph”
-* <a href="#5"> 具备全球拨尖性的百万 TPS 超级区链
+* <a href="#5"> 具备全球拨尖性的百万TPS超级区链
 * <a href="#6"> 更多详情
+
 
 ## <a id="1"> KDH 简介
 
-Key Decade Holdings, 称为 KDH控股集团        
-（简称 KDH）<br>
+**团队背景与历史** <br>
 
-创始于2017年，是一家位于在英属维尔京群岛 (BVI) 的 Fintech公司。<br>
+**Key Decade Holdings**, 称为**KDH**控股集团 <br>       
+（简称 **KDH**）<br>
 
-KDH 是由一群成功 ICOs 投资群体和顶尖技 <br>
+创始于2017年，是一家位于在英属维尔京群岛 (BVI) 的Fintech公司。<br>
+
+**KDH**是由一群成功 **ICOs** 投资群体和顶尖技 <br>
 术的区块链研发团队组建成的独家决策与执行机构。 <br>
 
 团队是来自著名区块链资产 Cardano、EOS、ICON，及 Stellar。 <br>
