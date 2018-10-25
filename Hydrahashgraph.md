@@ -1,7 +1,6 @@
 # 维基百科
-
-# **KDH官方**
 ![KDH](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/KDH%20logo%20-%20white%20s.jpg)
+# **KDH官方**
 
 **KDH背后的“大牛技术” <br>**
 **海德拉哈希混合链（**Hydrahashgraph**） <br>**
