@@ -307,7 +307,7 @@ KDH持有者 — 7%<br>
 答: 每一个人都要保管好自己的私钥，当然我们会要求玩家做实名认证，避免有任何纠纷。<br>
 
 
-## <a id="16"> **KDH****团队介绍**
+## <a id="16"> **KDH 团队介绍**
 
 ![KDH](https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/KDH%20logo%20-%20white%20s.jpg)
 
