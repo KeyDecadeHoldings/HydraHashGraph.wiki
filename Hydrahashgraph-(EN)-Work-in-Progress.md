@@ -19,3 +19,9 @@
 
 ## <a id="2"> **Block Chain**
 
+Blockchain, the driving force of the intermediary world.
+
+· Since the blockchain was born in 2008, distributed ledger technology has changed people's thinking about money. These draw resemblance historically with the steam engines and aviation technology.
+
+· However, the block chain development in the past ten years has gradually made the world understand the pain point of blockchain technology, which is the transaction volume (TPS) is too slow which causes serious network congestion.
+
