@@ -25,3 +25,29 @@ Blockchain, the driving force of the intermediary world.
 
 · However, the block chain development in the past ten years has gradually made the world understand the pain point of blockchain technology, which is the transaction volume (TPS) is too slow which causes serious network congestion.
 
+## <a id="3"> **Current Blockchain Transaction per Second (TPS)**
+
+How slow is the current blockchain transaction speed?
+
+· 1st Generation: Bitcoin transacts at up to 7 transactions per second.
+· 2nd Generation: Ethereum transacts at up to 15 transactions per second.
+· 3rd Generation: EOS transacts at up to 3,000 transactions per second.
+
+However it's still lackluster compared t VISA which transacts at up to 25,000 per second.
+
+· The transaction volume is too slow, which results in poor blockchain scalability.
+· High transaction costs and long confirmation times.
+· The current blockchain is still not universally applicable at the commercial level in the real world.
+
+## <a id="4"> **Hashgraph**
+
+To solve the defects of the blockchain, a new blockchain technology have emerged.
+
+· Hashgrah
+· Gossip Consensus mechanism algorithm for virtual voting of protocols 
+· Asynchronous Byzantine fault tolerance (ABFT）
+· Time stamps provide system fairness and maintain the actual order of transactions
+
+
+## <a id="5"> **Equip with the Worlds's faster **TPS** super blockchain**
+
