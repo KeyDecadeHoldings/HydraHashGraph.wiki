@@ -52,3 +52,19 @@ To solve the defects of the blockchain, a new blockchain technology have emerged
 ## <a id="5"> **Equip with the Worlds's faster **TPS** super blockchain**
 
 [[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
+
+Today, **KDH** has developed the world's first **"hybrid"** block chain, called the **HydraHashGraph**.
+
+
+HydraHashGraph is a data structure and consensus algorithm based on **DAG** network. It combines the consensus mechanism algorithm of virtual voting of Gossip protocol to achieve distributed consistency. It is a bottom transaction fee, decentralization and no mining of the Internet bottom trust network.
+
+· Combine block hain technologies such as Hashgraph,Ethereum, EOS, quantum chain, etc.
+· Built on the public chain and strengthening the consensus mechanism algorithm,
+·  To become the first superblock chain technology capable of handling more than 1 million transactions per second.
+
+· This speed enables the HydraHashGraph to meet the needs of large financial institutions.
+· It also enables HydraHashGraph to be used in e-commerce, global payments, stock markets, big data, online games, and social media trading scenarios.
+
+· This especially applies on online games and gambling games.
+· Due to the high efficiency, safety and fairness of HydraHashGraph,
+· It has attracted the attention of relevant industries of Game and introduced it for trial implementation.
