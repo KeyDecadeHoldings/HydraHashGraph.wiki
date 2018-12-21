@@ -53,18 +53,18 @@ To solve the defects of the blockchain, a new blockchain technology have emerged
 
 [[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
 
-Today, **KDH** has developed the world's first **"hybrid"** block chain, called the **HydraHashGraph**.
+Today, **KDH** has developed the world's first **"hybrid"** block chain, called the **HydraHashGraph**. <br>
 
 
-HydraHashGraph is a data structure and consensus algorithm based on **DAG** network. It combines the consensus mechanism algorithm of virtual voting of Gossip protocol to achieve distributed consistency. It is a bottom transaction fee, decentralization and no mining of the Internet bottom trust network.
+HydraHashGraph is a data structure and consensus algorithm based on **DAG** network. It combines the consensus mechanism algorithm of virtual voting of Gossip protocol to achieve distributed consistency. It is a bottom transaction fee, decentralization and no mining of the Internet bottom trust network. <br>
 
-· Combine block hain technologies such as Hashgraph,Ethereum, EOS, quantum chain, etc.
-· Built on the public chain and strengthening the consensus mechanism algorithm,
-·  To become the first superblock chain technology capable of handling more than 1 million transactions per second.
+· Combine block hain technologies such as Hashgraph,Ethereum, EOS, quantum chain, etc. <br>
+· Built on the public chain and strengthening the consensus mechanism algorithm, <br>
+·  To become the first superblock chain technology capable of handling more than 1 million transactions per second.<br>
 
-· This speed enables the HydraHashGraph to meet the needs of large financial institutions.
-· It also enables HydraHashGraph to be used in e-commerce, global payments, stock markets, big data, online games, and social media trading scenarios.
+· This speed enables the HydraHashGraph to meet the needs of large financial institutions.<br>
+· It also enables HydraHashGraph to be used in e-commerce, global payments, stock markets, big data, online games, and social media trading scenarios. <br>
 
-· This especially applies on online games and gambling games.
-· Due to the high efficiency, safety and fairness of HydraHashGraph,
-· It has attracted the attention of relevant industries of Game and introduced it for trial implementation.
+· This especially applies on online games and gambling games.<br>
+· Due to the high efficiency, safety and fairness of HydraHashGraph,<br>
+· It has attracted the attention of relevant industries of Game and introduced it for trial implementation.<br>
