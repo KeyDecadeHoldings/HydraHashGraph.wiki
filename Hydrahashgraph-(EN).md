@@ -51,3 +51,4 @@ To solve the defects of the blockchain, a new blockchain technology have emerged
 
 ## <a id="5"> **Equip with the Worlds's faster **TPS** super blockchain**
 
+[[https://github.com/KeyDecadeHoldings/HydraHashGraph/blob/master/Hydra-Logo-v1.0-White.jpg|alt=HydraHashGraph]]
